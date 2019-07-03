@@ -38,10 +38,6 @@
   - [编写一个加班餐机器人](#%E7%BC%96%E5%86%99%E4%B8%80%E4%B8%AA%E5%8A%A0%E7%8F%AD%E9%A4%90%E6%9C%BA%E5%99%A8%E4%BA%BA)
   - [编写一个成语接龙游戏机器人](#%E7%BC%96%E5%86%99%E4%B8%80%E4%B8%AA%E6%88%90%E8%AF%AD%E6%8E%A5%E9%BE%99%E6%B8%B8%E6%88%8F%E6%9C%BA%E5%99%A8%E4%BA%BA)
   - [使用sql备忘录](#%E4%BD%BF%E7%94%A8sql%E5%A4%87%E5%BF%98%E5%BD%95)
-  - [更新](#%E6%9B%B4%E6%96%B0)
-    - [0.0.1-SNAPSHOT (alpha base)](#001-SNAPSHOT-alpha-base)
-    - [0.0.2-SNAPSHOT](#002-SNAPSHOT)
-    - [0.0.3-SNAPSHOT](#003-SNAPSHOT)
   - [联系我](#%E8%81%94%E7%B3%BB%E6%88%91)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -180,16 +176,6 @@ editing
 editing
 ## 使用sql备忘录
 editing
-
-## 更新
-### 0.0.1-SNAPSHOT (alpha base)
-build
-
-### 0.0.2-SNAPSHOT 
-update doc
-
-### 0.0.3-SNAPSHOT 
-一大波优化
 
 ## 联系我
 - 邮箱：[i@abigant.com](mailto://i@abigant.com)  
